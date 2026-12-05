@@ -1,0 +1,23 @@
+.dart_tool/
+build/
+.flutter-plugins*
+.idea/
+*.iml
+
+# Archivos locales y temporales
+.vscode/
+android/.gradle/
+android/local.properties
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+node_modules
+
+# Credenciales privadas
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+*service-account*.json
+*firebase-adminsdk*.json

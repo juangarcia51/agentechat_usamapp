@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "269907431213",
+    "project_id": "agente-usam-app1",
+    "storage_bucket": "agente-usam-app1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:269907431213:android:28e93554b03906da98cda4",
+        "android_client_info": {
+          "package_name": "com.example.agente_tareas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvHryntCZg78sONbgnkqvyZDbCZk37R2w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
